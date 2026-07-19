@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aura Luxe Salon in Sector 104, Noida. Experience award-winning premium beauty transformations, bridal makeup, skincare, and hair styling in a luxury minimal oasis.">
+  <meta name="keywords" content="Aura Luxe Salon, Premium Salon Noida, Bridal Makeup Noida, Hair Styling Sector 104, Skincare Noida, Hydra Facial Sector 104, Nail Studio Noida">
+  <title>Aura Luxe Salon | Where Beauty Meets Luxury | Sector 104 Noida</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  
+  <!-- Preload Fonts and Hero Image for Core Web Vitals (LCP) -->
+  <link rel="preload" href="assets/hero_bg.png" as="image" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css?v=1.1.2">
+</head>
+<body>
+
+  <!-- Custom Cursor & Spotlight Effects -->
+  <div class="custom-cursor" id="custom-cursor" aria-hidden="true"></div>
+  <div class="custom-cursor-dot" id="custom-cursor-dot" aria-hidden="true"></div>
+  <div class="spotlight-effect" id="spotlight-effect" aria-hidden="true"></div>
+
+  <!-- Premium Preloader -->
+  <div id="preloader" role="dialog" aria-modal="true" aria-label="Loading Aura Luxe Experience">
+    <div class="preloader-content">
+      <img src="assets/logo.png" alt="Aura Luxe Logo" class="preloader-logo-img">
+      <div class="preloader-sub">AURA LUXE SALON</div>
+      <div class="preloader-line-container">
+        <div class="preloader-line" id="preloader-line"></div>
+      </div>
+      <div class="preloader-percentage" id="preloader-percentage">0%</div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Sticky Transparent Glass Header -->
+  <header id="main-header">
+    <div class="header-container">
+      <a href="#" class="logo-link" aria-label="Aura Luxe Salon Home">
+        <img src="assets/logo.png" alt="Aura Luxe Logo" class="logo-img">
+        <span class="logo-txt">AURA <span class="gold-text">LUXE</span></span>
+      </a>
+      
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="#about" class="nav-link-hover">Why Us</a></li>
+          <li><a href="#services" class="nav-link-hover">Services</a></li>
+          <li><a href="#bridal" class="nav-link-hover">Bridal Collection</a></li>
+          <li><a href="#gallery" class="nav-link-hover">Gallery</a></li>
+          <li><a href="#experts" class="nav-link-hover">Experts</a></li>
+          <li><a href="#faq" class="nav-link-hover">FAQs</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#booking" class="btn-primary btn-nav magnetic-btn" id="nav-booking-cta">
+          <span>Book Appointment</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Navigation -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay" aria-hidden="true">
+    <nav class="mobile-nav-menu" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="#about" class="mobile-nav-link">Why Us</a></li>
+        <li><a href="#services" class="mobile-nav-link">Services</a></li>
+        <li><a href="#bridal" class="mobile-nav-link">Bridal Collection</a></li>
+        <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
+        <li><a href="#experts" class="mobile-nav-link">Experts</a></li>
+        <li><a href="#faq" class="mobile-nav-link">FAQs</a></li>
+        <li><a href="#booking" class="mobile-nav-link btn-primary mobile-booking-link">Book Now</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Section 1: Cinematic Hero -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-wrapper">
+        <video class="hero-bg-video" autoplay loop muted playsinline poster="assets/hero_bg.png">
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-beauty-treatment-in-a-salon-40263-large.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+      </div>
+      
+      <div class="hero-content-container">
+        <div class="hero-text-content">
+          <div class="hero-tagline fade-in-element">SINCE 2018 &bull; NOIDA SECTOR 104</div>
+          <h1 class="hero-title fade-in-element">
+            Where Beauty <br>
+            <span class="italic-garamond">Meets Luxury</span>
+          </h1>
+          <p class="hero-subheading fade-in-element">
+            Bridal Makeup &bull; Hair Styling &bull; Skincare &bull; Nail Studio
+          </p>
+          
+          <div class="hero-ctas fade-in-element">
+            <a href="#booking" class="btn-primary btn-large magnetic-btn" id="hero-primary-cta">
+              <span>Book Appointment</span>
+            </a>
+            <a href="#services" class="btn-secondary btn-large magnetic-btn" id="hero-secondary-cta">
+              <span>Explore Services</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Floating Glass Appointment Card & Badges -->
+        <div class="hero-floating-card-wrapper fade-in-element">
+          <div class="hero-glass-card">
+            <div class="rating-stars">
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+            </div>
+            <div class="card-metric"><span class="counter" data-target="1000">0</span>+</div>
+            <p class="card-desc">Happy Clients transformed into their radiant selves.</p>
+            <div class="card-badges-grid">
+              <div class="badge-item">
+                <span class="badge-dot"></span>
+                <span>Professional Artists</span>
+              </div>
+              <div class="badge-item">
+                <span class="badge-dot"></span>
+                <span>Premium Products</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+    </section>
+
+    <!-- Moveable Infinite Ticker Strip -->
+    <div class="ticker-wrap" aria-hidden="true" id="luxury-ticker">
+      <div class="ticker-track">
+        <div class="ticker-item">BRIDAL MAKEUP</div>
+        <div class="ticker-dot"></div>
+        <div class="ticker-item">HAIR STYLING</div>
+        <div class="ticker-dot"></div>
+        <div class="ticker-item">SKINCARE GLOW</div>
+        <div class="ticker-dot"></div>
+        <div class="ticker-item">NAIL ATELIER</div>
+        <div class="ticker-dot"></div>
+        <div class="ticker-item">PARTY GLAMOUR</div>
+        <div class="ticker-dot"></div>
+        <div class="ticker-item">AURA LUXE SALON</div>
+        <div class="ticker-dot"></div>
+        <!-- Duplicated track items to ensure seamless infinite looping -->
+        <div class="ticker-item">BRIDAL MAKEUP</div>
+        <div class="ticker-dot"></div>
+        <div class="ticker-item">HAIR STYLING</div>
+        <div class="ticker-dot"></div>
+        <div class="ticker-item">SKINCARE GLOW</div>
+        <div class="ticker-dot"></div>
+        <div class="ticker-item">NAIL ATELIER</div>
+        <div class="ticker-dot"></div>
+        <div class="ticker-item">PARTY GLAMOUR</div>
+        <div class="ticker-dot"></div>
+        <div class="ticker-item">AURA LUXE SALON</div>
+        <div class="ticker-dot"></div>
+      </div>
+    </div>
+
+    <!-- Section 2: Why Aura Luxe (Benefits) -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">THE AURA STANDARD</span>
+          <h2 class="section-title">Redefining Elegance</h2>
+          <p class="section-desc">We combine world-class products, highly specialized talent, and a luxury aesthetic to design a personalized experience that highlights your unique aura.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Card 1 -->
+          <div class="about-card glass-card scroll-reveal-item">
+            <div class="card-icon" aria-hidden="true">&#10024;</div>
+            <h3 class="card-title">Editorial Excellence</h3>
+            <p class="card-text">Our handpicked bridal makeup artists and hair stylists are certified by leading global institutes, bringing high-fashion beauty directly to you.</p>
+          </div>
+          <!-- Card 2 -->
+          <div class="about-card glass-card scroll-reveal-item">
+            <div class="card-icon" aria-hidden="true">&#127756;</div>
+            <h3 class="card-title">Couture Products</h3>
+            <p class="card-text">We exclusively use premium, dermatologically certified cosmetic brands including Chanel Beauty, Dior, Charlotte Tilbury, and Rare Beauty.</p>
+          </div>
+          <!-- Card 3 -->
+          <div class="about-card glass-card scroll-reveal-item">
+            <div class="card-icon" aria-hidden="true">&#9749;</div>
+            <h3 class="card-title">Sensory Oasis</h3>
+            <p class="card-text">Our Sector 104 salon is designed with warm ivory tones, soft gold lighting, and private suites to ensure a peaceful, luxurious escape.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive Services -->
+    <section id="services" class="services-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">OUR ATELIER</span>
+          <h2 class="section-title">The Services Menu</h2>
+          <p class="section-desc">Indulge in our curated beauty transformations. Hover over a service to explore our specialized craft.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1: Bridal -->
+          <div class="service-card scroll-reveal-item" data-image="assets/service_bridal.png">
+            <div class="service-img-bg" style="background-image: url('assets/service_bridal.png');"></div>
+            <div class="service-card-content">
+              <span class="service-cat">BRIDAL</span>
+              <h3 class="service-title">Bridal Makeup</h3>
+              <p class="service-details">High-definition airbrush and traditional HD bridal makeup. Includes preview consultation, skin prep, lash extensions, and draping.</p>
+              <div class="service-footer">
+                <span class="service-price">Starting from ₹25,000</span>
+                <a href="#booking" class="service-cta-link">Book Now &#8594;</a>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2: Hair Styling -->
+          <div class="service-card scroll-reveal-item" data-image="assets/service_hair.png">
+            <div class="service-img-bg" style="background-image: url('assets/service_hair.png');"></div>
+            <div class="service-card-content">
+              <span class="service-cat">HAIR</span>
+              <h3 class="service-title">Couture Styling & Color</h3>
+              <p class="service-details">Precision hair design, advanced Balayage, root touches, Keratin treatments, and restorative Hair Spa therapies with luxury Olaplex formulations.</p>
+              <div class="service-footer">
+                <span class="service-price">Starting from ₹1,500</span>
+                <a href="#booking" class="service-cta-link">Book Now &#8594;</a>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3: Skincare -->
+          <div class="service-card scroll-reveal-item" data-image="assets/service_skin.png">
+            <div class="service-img-bg" style="background-image: url('assets/service_skin.png');"></div>
+            <div class="service-card-content">
+              <span class="service-cat">SKINCARE</span>
+              <h3 class="service-title">Hydra Facial & Skincare</h3>
+              <p class="service-details">Multi-step medical-grade Hydra Facials, custom chemical peels, gold collagen facials, and anti-aging skin therapy designed for a luminous glass-skin glow.</p>
+              <div class="service-footer">
+                <span class="service-price">Starting from ₹4,500</span>
+                <a href="#booking" class="service-cta-link">Book Now &#8594;</a>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4: Nails -->
+          <div class="service-card scroll-reveal-item" data-image="assets/service_nails.png">
+            <div class="service-img-bg" style="background-image: url('assets/service_nails.png');"></div>
+            <div class="service-card-content">
+              <span class="service-cat">NAIL STUDIO</span>
+              <h3 class="service-title">Nail Art & Extensions</h3>
+              <p class="service-details">Premium acrylic/gel extensions, builder gel overlays, Russian manicures, and custom luxury gold/chrome hand-painted nail designs.</p>
+              <div class="service-footer">
+                <span class="service-price">Starting from ₹2,000</span>
+                <a href="#booking" class="service-cta-link">Book Now &#8594;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="services-extra-grid scroll-reveal">
+          <div class="extra-service-item scroll-reveal-item">
+            <h4>Party Makeup</h4>
+            <p>Elegant high-glam or soft dewy looks for cocktail parties and gala events.</p>
+            <span class="extra-price">₹8,000 onwards</span>
+          </div>
+          <div class="extra-service-item scroll-reveal-item">
+            <h4>Pre-Bridal Package</h4>
+            <p>Comprehensive glow rituals: body polishing, luxury facials, waxing, and hair nourishing.</p>
+            <span class="extra-price">₹18,000 onwards</span>
+          </div>
+          <div class="extra-service-item scroll-reveal-item">
+            <h4>Hair Spa Restore</h4>
+            <p>Deep hydration masks and scalp massage to nourish damaged hair fibers.</p>
+            <span class="extra-price">₹2,500 onwards</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Bridal Collection Showcase -->
+    <section id="bridal" class="bridal-section scroll-reveal">
+      <div class="section-container">
+        <div class="editorial-layout">
+          <div class="editorial-image-col scroll-reveal-item">
+            <div class="editorial-image-wrapper parallax-container">
+              <img src="assets/bridal_showcase.png" alt="Aura Luxe Bridal Couture editorial model" class="parallax-element">
+            </div>
+          </div>
+          <div class="editorial-text-col scroll-reveal-item">
+            <span class="editorial-subtitle">THE BRIDAL COLLECTION</span>
+            <h2 class="editorial-title">Timeless Grace</h2>
+            <p class="editorial-lead">Your wedding day is a tapestry of once-in-a-lifetime moments. We believe your makeup should be an extension of your inner light.</p>
+            <p class="editorial-paragraph">Our signature bridal look is clean, radiant, and sophisticated. We focus on enhancing structural features, styling beautiful hair trails, and establishing a cohesive aesthetic from veil to jewelry draping.</p>
+            <div class="bridal-stats">
+              <div class="bridal-stat-item">
+                <span class="stat-num counter" data-target="250">0</span>
+                <span class="stat-lbl">Brides Styled</span>
+              </div>
+              <div class="bridal-stat-item">
+                <span class="stat-num">100%</span>
+                <span class="stat-lbl">Satisfaction</span>
+              </div>
+            </div>
+            <a href="#booking" class="btn-primary magnetic-btn">
+              <span>Reserve Bridal Consultation</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Before & After Masonry Gallery -->
+    <section id="gallery" class="gallery-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">THE TRANSFORMATION</span>
+          <h2 class="section-title">Before & After Gallery</h2>
+          <p class="section-desc">Click on any transformation to examine the radiant details in our lightbox viewer.</p>
+        </div>
+
+        <div class="masonry-gallery">
+          <!-- Item 1 -->
+          <div class="gallery-item scroll-reveal-item" data-src="assets/service_bridal.png">
+            <div class="gallery-img-wrapper">
+              <img src="assets/service_bridal.png" alt="Bridal Transformation detail, flawless skin finish">
+              <div class="gallery-overlay">
+                <span class="gallery-tag">Bridal HD Makeup</span>
+                <span class="gallery-action">Click to Zoom</span>
+              </div>
+            </div>
+          </div>
+          <!-- Item 2 (Video) -->
+          <div class="gallery-item scroll-reveal-item" data-src="https://assets.mixkit.co/videos/preview/mixkit-hairdresser-styling-hair-of-a-woman-40267-large.mp4" data-type="video">
+            <div class="gallery-img-wrapper">
+              <img src="assets/service_hair.png" alt="Hair styling Balayage finish, bouncy curls video">
+              <div class="gallery-overlay">
+                <span class="gallery-tag">Balayage & Styling</span>
+                <span class="gallery-action">Click to Play Video</span>
+              </div>
+            </div>
+          </div>
+          <!-- Item 3 (Video) -->
+          <div class="gallery-item scroll-reveal-item" data-src="https://assets.mixkit.co/videos/preview/mixkit-beauty-treatment-in-a-salon-40263-large.mp4" data-type="video">
+            <div class="gallery-img-wrapper">
+              <img src="assets/service_skin.png" alt="Hydra Facial skin hydration therapy video">
+              <div class="gallery-overlay">
+                <span class="gallery-tag">Hydra Facial Glow</span>
+                <span class="gallery-action">Click to Play Video</span>
+              </div>
+            </div>
+          </div>
+          <!-- Item 4 -->
+          <div class="gallery-item scroll-reveal-item" data-src="assets/service_nails.png">
+            <div class="gallery-img-wrapper">
+              <img src="assets/service_nails.png" alt="Delicate custom gel nail extension art">
+              <div class="gallery-overlay">
+                <span class="gallery-tag">Custom Gel Extensions</span>
+                <span class="gallery-action">Click to Zoom</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox-modal" aria-hidden="true" role="dialog" aria-label="Image/Video Zoom Detail">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+      <div class="lightbox-content">
+        <img id="lightbox-img" src="" alt="Zoomed view of gallery transformation">
+        <video id="lightbox-video" src="" controls autoplay loop muted playsinline style="display: none; max-width: 100%; max-height: 70vh; border-radius: 12px; border: 1px solid var(--accent-gold); box-shadow: var(--shadow-premium-medium);"></video>
+        <div id="lightbox-caption" class="lightbox-caption">Transformation Detail</div>
+      </div>
+    </div>
+
+    <!-- Section 6: Process Timeline -->
+    <section id="process" class="process-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">YOUR JOURNEY</span>
+          <h2 class="section-title">The Three-Step Ritual</h2>
+          <p class="section-desc">From selecting a date to enjoying a calming premium beverage as our artists style you.</p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-progress-line" id="timeline-progress-line"></div>
+          
+          <div class="timeline-step scroll-reveal-item" data-step="1">
+            <div class="step-num">01</div>
+            <div class="step-content glass-card">
+              <h3 class="step-title">Book</h3>
+              <p class="step-text">Choose your desired salon rituals and pick a date through our secure online scheduling engine.</p>
+            </div>
+          </div>
+          
+          <div class="timeline-step scroll-reveal-item" data-step="2">
+            <div class="step-num">02</div>
+            <div class="step-content glass-card">
+              <h3 class="step-title">Confirm</h3>
+              <p class="step-text">Receive a quick confirmation call or WhatsApp message within 30 minutes from our concierge to secure your session details.</p>
+            </div>
+          </div>
+          
+          <div class="timeline-step scroll-reveal-item" data-step="3">
+            <div class="step-num">03</div>
+            <div class="step-content glass-card">
+              <h3 class="step-title">Visit & Glow</h3>
+              <p class="step-text">Arrive at our Sector 104 sanctuary. Relax with champagne or gourmet coffee while our specialists curate your custom transformation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Testimonials -->
+    <section id="testimonials" class="testimonials-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">TESTIMONIALS</span>
+          <h2 class="section-title">Aura Stories</h2>
+          <p class="section-desc">Discover how our clients describe their premium experience at Aura Luxe Salon Noida.</p>
+        </div>
+
+        <div class="testimonials-carousel-wrapper">
+          <div class="testimonials-slider" id="testimonials-slider">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide glass-card active">
+              <div class="testimonial-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-quote">"Aura Luxe is by far the most premium beauty salon in Noida. I booked my bridal makeup here, and the experience was flawless. The makeup was radiant, stayed intact all night, and I felt so taken care of."</p>
+              <div class="testimonial-author">
+                <span class="author-name">Anjali Sharma</span>
+                <span class="author-loc">Sector 104, Noida</span>
+              </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="testimonial-slide glass-card">
+              <div class="testimonial-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-quote">"Their Hydra Facial is unmatched. My skin has never looked so clear and glowing. The aesthetic of the salon itself is pure luxury, reminiscent of premium boutique hotels."</p>
+              <div class="testimonial-author">
+                <span class="author-name">Priyanka Sen</span>
+                <span class="author-loc">Sector 93, Noida</span>
+              </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="testimonial-slide glass-card">
+              <div class="testimonial-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-quote">"The only salon in Noida that truly understands luxury hair styling. The Balayage highlights done by their senior stylists are perfect, keeping my hair healthy and beautifully colored."</p>
+              <div class="testimonial-author">
+                <span class="author-name">Riya Goel</span>
+                <span class="author-loc">Sector 137, Noida</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-dots" id="carousel-dots" aria-label="Testimonial slides controls">
+            <button class="carousel-dot active" data-slide="0" aria-label="Slide 1"></button>
+            <button class="carousel-dot" data-slide="1" aria-label="Slide 2"></button>
+            <button class="carousel-dot" data-slide="2" aria-label="Slide 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Meet Our Experts -->
+    <section id="experts" class="experts-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">OUR TEAM</span>
+          <h2 class="section-title">Masters of Craft</h2>
+          <p class="section-desc">Meet the certified senior beauty directors dedicated to bringing your custom look to life.</p>
+        </div>
+
+        <div class="experts-grid">
+          <!-- Expert 1 -->
+          <div class="expert-card scroll-reveal-item">
+            <div class="expert-img-wrapper">
+              <img src="assets/service_bridal.png" alt="Aishwarya Sen, Senior Bridal Makeup Artist">
+              <div class="expert-info-overlay">
+                <h3 class="expert-name">Aishwarya Sen</h3>
+                <span class="expert-role">Chief Bridal Director (8+ Yrs Exp)</span>
+                <p class="expert-bio">Specialized in high-definition airbrush styling, dewy finishes, and editorial bridal drapes.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Expert 2 -->
+          <div class="expert-card scroll-reveal-item">
+            <div class="expert-img-wrapper">
+              <img src="assets/service_hair.png" alt="Vikram Malhotra, Master Hair Stylist">
+              <div class="expert-info-overlay">
+                <h3 class="expert-name">Vikram Malhotra</h3>
+                <span class="expert-role">Senior Hair Couturier (10+ Yrs Exp)</span>
+                <p class="expert-bio">Trained at Vidal Sassoon, specializing in luxury Balayage, keratin correction, and precision hair design.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Expert 3 -->
+          <div class="expert-card scroll-reveal-item">
+            <div class="expert-img-wrapper">
+              <img src="assets/service_skin.png" alt="Dr. Meera Rajput, Skincare Specialist">
+              <div class="expert-info-overlay">
+                <h3 class="expert-name">Dr. Meera Rajput</h3>
+                <span class="expert-role">Senior Aesthetician (6+ Yrs Exp)</span>
+                <p class="expert-bio">Expert in advanced Hydra Facials, customized peels, collagen therapies, and skin nutrition.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Instagram Style Gallery -->
+    <section id="instagram" class="instagram-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">SOCIAL MEDIAS</span>
+          <h2 class="section-title">Follow Our Canvas</h2>
+          <p class="section-desc">Get your daily beauty inspiration. Join our premium digital community on Instagram.</p>
+        </div>
+        
+        <div class="insta-grid-wrapper">
+          <div class="insta-grid" id="insta-grid">
+            <div class="insta-item">
+              <img src="assets/service_bridal.png" alt="Instagram bridal lookup post">
+              <div class="insta-overlay">
+                <span class="insta-likes">&#9829; 1,248</span>
+              </div>
+            </div>
+            <div class="insta-item">
+              <img src="assets/service_hair.png" alt="Instagram hair styling post">
+              <div class="insta-overlay">
+                <span class="insta-likes">&#9829; 943</span>
+              </div>
+            </div>
+            <div class="insta-item">
+              <img src="assets/service_skin.png" alt="Instagram skincare glow post">
+              <div class="insta-overlay">
+                <span class="insta-likes">&#9829; 1,512</span>
+              </div>
+            </div>
+            <div class="insta-item">
+              <img src="assets/service_nails.png" alt="Instagram nail art model post">
+              <div class="insta-overlay">
+                <span class="insta-likes">&#9829; 820</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: High-converting CTA Banner -->
+    <section class="premium-cta-banner scroll-reveal">
+      <div class="banner-gradient-bg"></div>
+      <div class="banner-content">
+        <h2 class="banner-title">Book Your Transformation</h2>
+        <p class="banner-subtitle">Experience a new standard of luxury self-care in Sector 104, Noida.</p>
+        <a href="#booking" class="btn-secondary btn-large magnetic-btn">
+          <span>Schedule Online Ritual</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Section 11: Interactive Booking System (Most visually striking) -->
+    <section id="booking" class="booking-section scroll-reveal">
+      <div class="section-container split-layout">
+        
+        <!-- Left Side: Visual Luxury Backdrop and info -->
+        <div class="booking-visual-col scroll-reveal-item">
+          <div class="booking-visual-wrapper">
+            <img src="assets/hero_bg.png" alt="Aura Luxe salon ambiance with soft lighting" class="booking-visual-img">
+            <div class="booking-visual-overlay"></div>
+            <div class="booking-visual-text">
+              <span class="gold-caps">RESERVATIONS</span>
+              <h3>Secure Your Session</h3>
+              <p>Online bookings are prioritized instantly. The date and time you select will be secured upon verification call.</p>
+              
+              <div class="info-badges-list">
+                <div class="info-badge">
+                  <span class="badge-icon">&#128338;</span>
+                  <div>
+                    <strong>Response Time</strong>
+                    <span>Call back in 30 minutes</span>
+                  </div>
+                </div>
+                <div class="info-badge">
+                  <span class="badge-icon">&#128222;</span>
+                  <div>
+                    <strong>Contact Helpline</strong>
+                    <span>+91 9354803102</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Luxury Glassmorphic Form -->
+        <div class="booking-form-col scroll-reveal-item">
+          <div class="booking-form-container glass-card" id="booking-card">
+            
+            <form id="appointment-form" novalidate>
+              <h3 class="form-heading">Online Reservation</h3>
+              <p class="form-subheading">Fill in your details below to schedule your personalized luxury beauty ritual.</p>
+
+              <!-- Floating Label Inputs -->
+              <div class="form-group">
+                <input type="text" id="booking-name" name="name" class="form-input" placeholder=" " required minlength="3">
+                <label for="booking-name" class="form-label">Full Name</label>
+                <span class="error-msg" id="name-error">Please enter your full name (min 3 characters)</span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <input type="tel" id="booking-phone" name="phone" class="form-input" placeholder=" " required pattern="^[6-9]\d{9}$">
+                  <label for="booking-phone" class="form-label">Phone Number (10 digits)</label>
+                  <span class="error-msg" id="phone-error">Please enter a valid 10-digit mobile number</span>
+                </div>
+                
+                <div class="form-group">
+                  <input type="email" id="booking-email" name="email" class="form-input" placeholder=" ">
+                  <label for="booking-email" class="form-label">Email Address (Optional)</label>
+                  <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <select id="booking-service" name="service" class="form-select" required>
+                  <option value="" disabled selected hidden>Select Service Ritual</option>
+                  <option value="Bridal Makeup">Bridal Makeup Couture</option>
+                  <option value="Hair Styling & Color">Hair Styling & Advanced Color</option>
+                  <option value="Hydra Facial">Hydra Facial Treatment</option>
+                  <option value="Nail Extensions">Premium Nail extensions</option>
+                  <option value="Party Makeup">Party Makeup Design</option>
+                  <option value="Pre Bridal Package">Pre-Bridal Nourishing Package</option>
+                  <option value="Custom Consultation">Custom Beauty Consultation</option>
+                </select>
+                <span class="error-msg" id="service-error">Please select a service ritual</span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <input type="date" id="booking-date" name="date" class="form-input" placeholder=" " required>
+                  <label for="booking-date" class="form-label">Preferred Date</label>
+                  <span class="error-msg" id="date-error">Please select a future date</span>
+                </div>
+                
+                <div class="form-group">
+                  <select id="booking-time" name="time" class="form-select" required>
+                    <option value="" disabled selected hidden>Preferred Time</option>
+                    <option value="10:00 AM">10:00 AM - 12:00 PM</option>
+                    <option value="12:00 PM">12:00 PM - 02:00 PM</option>
+                    <option value="02:00 PM">02:00 PM - 04:00 PM</option>
+                    <option value="04:00 PM">04:00 PM - 06:00 PM</option>
+                    <option value="06:00 PM">06:00 PM - 08:00 PM</option>
+                  </select>
+                  <span class="error-msg" id="time-error">Please select a preferred slot</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <textarea id="booking-message" name="message" class="form-textarea" placeholder=" " rows="3"></textarea>
+                <label for="booking-message" class="form-label">Special instructions or requests (Optional)</label>
+              </div>
+
+              <button type="submit" class="btn-primary btn-submit magnetic-btn" id="submit-booking">
+                <span>Book Appointment</span>
+              </button>
+            </form>
+
+            <!-- Success Animation Overlay (Hidden initially) -->
+            <div class="success-overlay" id="success-overlay" aria-hidden="true" role="status">
+              <div class="success-content">
+                <div class="success-icon">&#10004;</div>
+                <h4 class="success-title">Ritual Requested</h4>
+                <p class="success-message">Thank you, <strong id="success-client-name">Guest</strong>. We have received your appointment request for <strong id="success-service">Service</strong> on <strong id="success-date">Date</strong>.</p>
+                <p class="success-next-steps">Our concierge will contact you on <strong id="success-phone">Phone</strong> via call or WhatsApp within 30 minutes to finalize.</p>
+                <button type="button" class="btn-secondary btn-close-success" id="close-success-btn">
+                  <span>Close Window</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 12: Interactive FAQ -->
+    <section id="faq" class="faq-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">QUESTIONS</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Everything you need to know about our reservation guidelines and custom salon services.</p>
+        </div>
+
+        <div class="faq-accordion">
+          <!-- Item 1 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span class="faq-question">Do you offer bridal makeup consultation and previews?</span>
+              <span class="faq-icon-indicator">+</span>
+            </button>
+            <div class="faq-panel">
+              <p class="faq-text">Yes, we provide customizable bridal consultations. We offer detailed preview trials (chargeable, but adjusted in final bridal booking packages) where our bridal makeup artist outlines skin preparation protocols, custom shades, and lash selections.</p>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span class="faq-question">What premium beauty products do you use?</span>
+              <span class="faq-icon-indicator">+</span>
+            </button>
+            <div class="faq-panel">
+              <p class="faq-text">We strictly utilize luxury certified products: Chanel, Dior, Charlotte Tilbury, Rare Beauty, Estée Lauder, Olaplex, NARS, and Moroccanoil. We prioritize formulas that look stunning in HD and ensure long wear.</p>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span class="faq-question">Can I reschedule or cancel my online appointment?</span>
+              <span class="faq-icon-indicator">+</span>
+            </button>
+            <div class="faq-panel">
+              <p class="faq-text">Absolutely. You can cancel or reschedule up to 24 hours before your booking slot. Simply contact our support concierge line at +91 9354803102 or WhatsApp us, and we will update your schedule instantly.</p>
+            </div>
+          </div>
+          <!-- Item 4 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span class="faq-question">Where is Aura Luxe Salon located in Noida?</span>
+              <span class="faq-icon-indicator">+</span>
+            </button>
+            <div class="faq-panel">
+              <p class="faq-text">We are situated in HA-104, Hazipur, Sector 104, Noida. It is a premium destination easily accessible with ample parking spaces, situated near prime retail corridors.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Luxury Minimal Footer -->
+  <footer class="luxury-footer">
+    <div class="footer-container">
+      <div class="footer-brand-col">
+        <div class="footer-logo-wrapper">
+          <img src="assets/logo.png" alt="Aura Luxe Logo" class="footer-logo-img">
+          <h3 class="footer-logo">AURA <span class="gold-text">LUXE</span></h3>
+        </div>
+        <p class="footer-brand-desc">Creating bespoke beauty transformations and high-fashion bridal styling in a luxury minimal sanctuary.</p>
+        
+        <div class="footer-socials">
+          <a href="https://instagram.com/auraluxesalon" class="social-link" target="_blank" rel="noopener" aria-label="Instagram Profile">INSTAGRAM</a>
+          <a href="https://wa.me/919354803102" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp Chat">WHATSAPP</a>
+          <a href="tel:+919354803102" class="social-link" aria-label="Phone Hotline">CALL US</a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 class="footer-heading">DIRECTORY</h4>
+        <ul>
+          <li><a href="#about" class="footer-link">Why Aura Luxe</a></li>
+          <li><a href="#services" class="footer-link">Services Menu</a></li>
+          <li><a href="#bridal" class="footer-link">Bridal Couture</a></li>
+          <li><a href="#gallery" class="footer-link">Transformation Gallery</a></li>
+          <li><a href="#booking" class="footer-link">Book Appointment</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-info-col">
+        <h4 class="footer-heading">VISIT ATELIER</h4>
+        <p class="footer-address">
+          HA-104, Hazipur,<br>
+          Sector 104, Noida,<br>
+          Uttar Pradesh - 201301
+        </p>
+        <div class="opening-hours">
+          <span>DAILY: 10:00 AM - 08:00 PM</span>
+        </div>
+        <a href="https://maps.google.com/?q=HA-104,+Hazipur,+Sector+104,+Noida" target="_blank" rel="noopener" class="btn-maps magnetic-btn" id="footer-maps-btn">
+          <span>Locate on Google Maps</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Aura Luxe Salon. All Rights Reserved. Crafted with Luxury Aesthetics.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Sticky Action Buttons -->
+  <div class="floating-actions" aria-label="Sticky actions">
+    <a href="https://wa.me/919354803102" class="floating-btn whatsapp-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.725 1.45 5.489.002 9.961-4.438 9.964-9.885.002-2.638-1.024-5.117-2.892-6.988-1.868-1.871-4.354-2.901-6.992-2.902-5.49 0-9.962 4.439-9.965 9.886-.001 1.705.441 3.328 1.282 4.707l-.99 3.61 3.798-.988zM17.487 14.4c-.3-.15-1.78-.88-2.057-.98-.278-.1-.482-.15-.683.15-.201.3-.778.98-.955 1.18-.177.2-.355.22-.656.07-1.18-.59-2.07-.94-2.88-2.33-.2-.35-.2-.05-.4-.35.15-.3.45-.6.6-.75.15-.15.2-.25.3-.45.1-.2.05-.38-.02-.53-.07-.15-.683-1.65-.937-2.25-.247-.6-.5-.52-.683-.53-.177-.008-.38-.01-.582-.01-.2 0-.53.07-.807.38-.278.3-1.062 1.04-1.062 2.53 0 1.49 1.08 2.93 1.23 3.13.15.2 2.126 3.25 5.15 4.56.718.31 1.28.496 1.716.635.722.23 1.38.197 1.9.12.58-.087 1.78-.727 2.03-1.43.25-.7.25-1.3.177-1.43-.073-.13-.278-.2-.578-.35z"/>
+      </svg>
+    </a>
+    <a href="tel:+919354803102" class="floating-btn call-btn" aria-label="Call Aura Luxe Salon">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M20 22.622c-5.596 0-10.746-3.822-13.985-7.061-3.239-3.239-7.061-8.389-7.061-13.985 0-1.127.918-2.045 2.045-2.045h3.91c.997 0 1.839.718 1.996 1.706l.872 5.449c.143.898-.242 1.802-.977 2.298l-2.455 1.658c1.378 2.68 3.52 4.822 6.2 6.2l1.658-2.455c.496-.735 1.4-1.12 2.298-.977l5.449.872c.988.157 1.706.999 1.706 1.996v3.91c0 1.127-.918 2.045-2.045 2.045z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- Floating Mobile Booking Button -->
+  <a href="#booking" class="mobile-floating-booking-btn" id="mobile-floating-booking" aria-label="Book Appointment Now">
+    <span>Book Now</span>
+  </a>
+
+  <script src="script.js?v=1.1.2"></script>
+</body>
+</html>
